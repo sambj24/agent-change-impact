@@ -1,0 +1,1061 @@
+{
+  "note": "Indicative mappings only. A starting point for your own mapping, not a claim of certification or compliance. Confirm each mapping with your assessor.",
+  "frameworks": [
+    "NIST AI RMF",
+    "NIST CSF 2.0",
+    "ISO/IEC 42001",
+    "ISO/IEC 27001",
+    "HIPAA",
+    "HITRUST CSF",
+    "SOC 2",
+    "EU AI Act",
+    "OWASP LLM Top 10",
+    "MITRE ATLAS",
+    "CSA AICM",
+    "NIST SP 800-53"
+  ],
+  "controls": {
+    "AG-01": {
+      "title": "Named owner for every agent",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Govern 1.1, 2.1 accountability and roles",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "GV.RR roles and responsibilities",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 5.3 roles and responsibilities",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.2 information security roles",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(2) assigned security responsibility",
+          "confidence": "medium",
+          "note": "HIPAA names a security official, not an agent owner"
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "Domain 09 information protection program",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC1.3 structure, responsibility, authority",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 26 deployer obligations",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Governance and risk management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "PM program management family",
+          "confidence": "medium",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-02": {
+      "title": "Approval record before production access",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Govern 1.2, Map 1.1 context and risk tolerance",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "GV.RM risk management strategy",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 6.1 risk actions, 8.2 AI system impact assessment",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.8 project management",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(1) risk analysis and management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09.a information security policy and program",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC3.2 risk assessment",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 9 risk management system",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Governance and risk management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "RA risk assessment, CA authorization families",
+          "confidence": "medium",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-03": {
+      "title": "Agent identity separate from human identity",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 2.2 mechanisms for human oversight and control",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.AA identity management and access control",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3 AI system operation controls",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.15 to 5.17 access and identity",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.312(a)(1) access control, 164.312(d) person or entity authentication",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "01.b user identification and authentication",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC6.1 logical access security",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 15 accuracy and cybersecurity",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM06 excessive agency",
+          "confidence": "medium",
+          "note": "Identity separation limits agency"
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Valid accounts technique category",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Identity and access management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "IA identification and authentication, AC access control",
+          "confidence": "high",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-04": {
+      "title": "Least-privilege tool scopes",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 2.2 control mechanisms",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.AA, PR.AC least privilege",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3 operational controls",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.15 access control, 8.2 privileged access",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.312(a)(1) access control, 164.502(b) minimum necessary",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "01.c access control",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC6.1, CC6.3 logical access",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 15 cybersecurity",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM06 excessive agency",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Privilege escalation tactic category",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Identity and access management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "AC-6 least privilege",
+          "confidence": "high",
+          "note": ""
+        }
+      ]
+    },
+    "AG-05": {
+      "title": "Human gate for write and high-impact actions",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Govern 1.3, Manage 2.1 human oversight",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.AA, DE.CM continuous monitoring",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3, 9.1 monitoring",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 8.3 information access restriction",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(4) information access management",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09 information protection program",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC7.2 system operations",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 14 human oversight",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM06 excessive agency",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Impact tactic category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Human oversight related controls",
+          "confidence": "low",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "AC, CM change and access families",
+          "confidence": "medium",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-06": {
+      "title": "PHI and PII boundary rules",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Map 2.1, Manage 2.3 data privacy",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.DS data security",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3, Annex A data for AI systems",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.12 classification, 5.34 privacy",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.502(b) minimum necessary, 164.514(d) uses and disclosures",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09.b data protection",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC6.5, P1.1 privacy",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 10 data and data governance",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM02 sensitive information disclosure",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Exfiltration tactic category",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Data security and privacy domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "SC system and communications protection, SI system integrity",
+          "confidence": "medium",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-07": {
+      "title": "Logging and audit trail",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 4.1 monitoring and measurement",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "DE.CM continuous monitoring, PR.PS platform security",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 9.1 monitoring and measurement",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 8.15 logging, 8.16 monitoring",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.312(b) audit controls",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09.aa audit logging",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC7.2, CC7.3 system operations",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 12 record-keeping",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM10 unbounded consumption",
+          "confidence": "low",
+          "note": "Logging supports detection, not a direct match"
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Defense evasion tactic category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Logging and monitoring domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "AU audit and accountability",
+          "confidence": "high",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-08": {
+      "title": "Model and vendor inventory, BAA before PHI",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Govern 6.1 third-party risk, Map 4.1",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "GV.SC supply chain risk management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.4 third-party and customer relationships",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.19 to 5.23 supplier relationships",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(b)(1) business associate contracts",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09.c third party assurance",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC9.2 vendor management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 25 value chain responsibilities",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM03 supply chain",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "ML supply chain compromise technique category",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Supply chain management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "SR supply chain risk management, SA system acquisition",
+          "confidence": "medium",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-09": {
+      "title": "Prompt and input handling rules",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 2.4 residual risk and input controls",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.DS, DE.AE adverse event analysis",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3 operational controls",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 8.26 application security requirements",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.312(e)(1) transmission security",
+          "confidence": "low",
+          "note": "Indirect match"
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09 information protection program",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC6.6, CC7.1 boundary protection and detection",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 15 resilience and cybersecurity",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM01 prompt injection",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Prompt injection technique category",
+          "confidence": "high",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Threat and vulnerability management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "SI-10 information input validation",
+          "confidence": "high",
+          "note": ""
+        }
+      ]
+    },
+    "AG-10": {
+      "title": "Output review for clinical or member-facing content",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Map 3.1, Manage 4.2 output quality",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "DE.CM, RS.MA incident management",
+          "confidence": "low",
+          "note": "Indirect match"
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3, 9.1 monitoring",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 8.29 security testing",
+          "confidence": "low",
+          "note": "Indirect match"
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.502 minimum necessary and safeguards",
+          "confidence": "low",
+          "note": "Indirect match"
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09 information protection program",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC7.4 recovery and operations",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 13 transparency, Article 14 human oversight",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM09 misinformation",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Impact tactic category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Human oversight related controls",
+          "confidence": "low",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "SI system integrity family",
+          "confidence": "low",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-11": {
+      "title": "Incident response for agent misuse",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 4.3 incident response",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "RS.MA, RS.AN incident response",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 10.1 nonconformity and corrective action",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.24 to 5.28 incident management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(6) security incident procedures",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09.ab incident management",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC7.4, CC7.5 incident response and recovery",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 72 post-market monitoring, Article 73 serious incident reporting",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM06 excessive agency",
+          "confidence": "low",
+          "note": "Response side, not prevention"
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Impact tactic category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Incident management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "IR incident response family",
+          "confidence": "high",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-12": {
+      "title": "Access recertification every 90 days",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Govern 1.5, Manage 4.1 review",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.AA, GV.OV oversight",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 9.3 management review",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.18 access rights review",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(4) information access management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "01.d access review",
+          "confidence": "medium",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC6.2, CC6.3 access provisioning and removal",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 26 deployer obligations",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Identity and access management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "AC-2 account management, CA continuous monitoring",
+          "confidence": "high",
+          "note": ""
+        }
+      ]
+    },
+    "AG-13": {
+      "title": "Change control for prompts, tools, and models",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 2.1, 4.1 change and monitoring",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "PR.PS platform security, GV.OV oversight",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.1 operational planning, 10.2 continual improvement",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 8.32 change management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.308(a)(8) evaluation after operational changes",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "09 information protection program",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC8.1 change management",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 17 quality management, Article 25 substantial modification",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM03 supply chain",
+          "confidence": "medium",
+          "note": "Model and tool changes are supply chain changes"
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "ML supply chain compromise technique category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Change control and configuration domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "CM configuration management family",
+          "confidence": "high",
+          "note": "Family level only"
+        }
+      ]
+    },
+    "AG-14": {
+      "title": "Kill switch and access revocation",
+      "mappings": [
+        {
+          "framework": "NIST AI RMF",
+          "requirement": "Manage 2.2, 4.3 control and response",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "NIST CSF 2.0",
+          "requirement": "RS.MI incident mitigation, PR.AA",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 42001",
+          "requirement": "Clause 8.3 operational controls",
+          "confidence": "medium",
+          "note": ""
+        },
+        {
+          "framework": "ISO/IEC 27001",
+          "requirement": "Annex A 5.18 access removal, 8.3 access restriction",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "HIPAA",
+          "requirement": "164.312(a)(2)(ii) emergency access procedure",
+          "confidence": "medium",
+          "note": "Related, not exact"
+        },
+        {
+          "framework": "HITRUST CSF",
+          "requirement": "01 access control domain",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "SOC 2",
+          "requirement": "CC7.3, CC7.4 detection and response",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "EU AI Act",
+          "requirement": "Article 14 human oversight, stop function",
+          "confidence": "high",
+          "note": ""
+        },
+        {
+          "framework": "OWASP LLM Top 10",
+          "requirement": "LLM06 excessive agency",
+          "confidence": "medium",
+          "note": "Containment for excessive agency"
+        },
+        {
+          "framework": "MITRE ATLAS",
+          "requirement": "Impact tactic category",
+          "confidence": "low",
+          "note": "Category level only"
+        },
+        {
+          "framework": "CSA AICM",
+          "requirement": "Incident management domain",
+          "confidence": "medium",
+          "note": "Domain level only"
+        },
+        {
+          "framework": "NIST SP 800-53",
+          "requirement": "IR-4 incident handling, AC-2 account management",
+          "confidence": "high",
+          "note": ""
+        }
+      ]
+    }
+  }
+}
